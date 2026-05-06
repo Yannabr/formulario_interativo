@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAMETRO - Formulário Interativo</title>
+    <link rel="stylesheet" href="styler.css">
+</head>
+<body>
+    <main class="container">
+        <section class="card">
+            <header class="card-header">
+                <h2>Desenvolvimento Front End</h2>
+                <p>Atividade Prática 3 — Desafio</p>
+            </header>
+
+            <form id="interactiveForm" novalidate>
+                
+                <div class="form-group">
+                    <label for="fullName">Nome Completo</label>
+                    <input 
+                        type="text" 
+                        id="fullName" 
+                        placeholder="Ex: Yanna Beatriz" 
+                        aria-describedby="nameError"
+                        aria-required="true"
+                    >
+                    <span class="error-message" id="nameError" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        placeholder="Ex: yanna@gmail.com" 
+                        aria-describedby="emailError"
+                        aria-required="true"
+                    >
+                    <span class="error-message" id="emailError" aria-live="polite"></span>
+                </div>
+
+                <button type="submit" id="submitBtn">Enviar Projeto</button>
+            </form>
+
+            <div id="successFeedback" class="success-container hidden" role="alert">
+                <div class="success-icon">✓</div>
+                <h3>Formulário Validado!</h3>
+                <p>Seu projeto está pronto para envio no Google Classroom.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
